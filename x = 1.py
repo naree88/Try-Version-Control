@@ -17,3 +17,6 @@ if __name__ == "__main__":
 
 
 print("This is a test of version control.")
+
+
+print("This line was added in a new version.")
